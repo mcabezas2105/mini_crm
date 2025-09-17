@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini CRM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mini CRM</h1>
+
+    <!-- Sección Clientes -->
+     <div class="container">
+    <section>
+        <h2>Agregar Cliente</h2>
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="text" id="telefono" placeholder="Teléfono" required>
+        <input type="text" id="empresa" placeholder="Empresa (opcional)">
+        <button onclick="crearCliente()">Crear Cliente</button>
+
+        <h3>Lista de Clientes</h3>
+        <ul id="listaClientes"></ul>
+    </section>
+
+    <!-- Sección Oportunidades -->
+    <section>
+        <h2>Agregar Oportunidad</h2>
+        <select id="clienteSelect"></select>
+        <input type="text" id="titulo" placeholder="Título" required>
+        <input type="number" id="monto" placeholder="Monto estimado" required>
+        <select id="estado">
+            <option value="nueva">Nueva</option>
+            <option value="en proceso">En proceso</option>
+            <option value="cerrada">Cerrada</option>
+        </select>
+        <button onclick="crearOportunidad()">Crear Oportunidad</button>
+
+        <h3>Lista de Oportunidades</h3>
+        <ul id="listaOportunidades"></ul>
+
+        <button onclick="exportarOportunidades()">Exportar Oportunidades (CSV)</button>
+    </section>
+    </div>
+    
+
+    <script src="main.js"></script>
+</body>
+</html>
